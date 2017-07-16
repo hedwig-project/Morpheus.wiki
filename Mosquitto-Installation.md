@@ -1,4 +1,5 @@
 **Windows**:
+
 Download Binary from https://mosquitto.org/
 
 Don´to forget about the dependencies: http://slproweb.com/products/Win32OpenSSL.html - install Win32 OpenSSL vXXXX Light, copy libeay32.dll ssleay32.dll to mosquitto
